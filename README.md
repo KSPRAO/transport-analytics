@@ -1,4 +1,4 @@
-# 🚌 Business Transport Operations Analytics
+#  Business Transport Operations Analytics
 
 An end-to-end automated analytics pipeline that extracts employee transport data from a SQL database, generates Excel reports, visualizes insights via an interactive Streamlit dashboard, and produces AI-generated business recommendations using Google Gemini.
 
@@ -10,7 +10,7 @@ An end-to-end automated analytics pipeline that extracts employee transport data
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Layer | Tool |
 |---|---|
@@ -23,7 +23,7 @@ An end-to-end automated analytics pipeline that extracts employee transport data
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 transport-analytics/
@@ -38,7 +38,7 @@ transport-analytics/
 
 ---
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
 ### 1. Clone the repository
 
@@ -77,7 +77,7 @@ GEMINI_API_KEY=your_gemini_api_key_here
 
 ---
 
-## 🚀 Running the Project
+##  Running the Project
 
 ### Option A — Run the full pipeline (SQL + Excel + AI in terminal)
 
@@ -101,7 +101,7 @@ Opens at `http://localhost:8501` in your browser.
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 - **KPI Cards** — Total Trips, Total Cost, No-Shows, Departments
 - **Bar Chart** — Cost breakdown by department
@@ -113,7 +113,7 @@ Opens at `http://localhost:8501` in your browser.
 
 ---
 
-## 🤖 AI Prompt Engineering
+##  AI Prompt Engineering
 
 The AI section uses a structured prompt with:
 - **Persona** — Expert Business Analyst
@@ -123,7 +123,7 @@ The AI section uses a structured prompt with:
 
 ---
 
-## 📦 Requirements
+##  Requirements
 
 All dependencies are listed in `requirements.txt`. Key packages:
 
@@ -138,15 +138,8 @@ python-dotenv
 
 ---
 
-## 🔒 Security Notes
 
-- Never commit your `.env` file — it's listed in `.gitignore`
-- Never hardcode API keys directly in source code
-- Rotate your API key if accidentally exposed
-
----
-
-## 👤 Author
+##  Author
 
 **K. Sai Prasanna Rao**  
 [GitHub](https://github.com/KSPRAO) · [LinkedIn](https://linkedin.com/in/k-sai-prasanna-rao) · kottesaiprasannarao@gmail.com
